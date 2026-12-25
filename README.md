@@ -1,11 +1,13 @@
-# Yersin University Login CAPTCHA OCR Lab
+# Yersin OCR
 
-[**ELGLabs**](https://github.com/ELGLabs) · Python 3.10+ · ONNX · [Giấy phép MIT](LICENSE) · [GitHub Releases](https://github.com/ELGLabs/yersin-university-login-captcha-ocr-lab/releases)
+[**ELGLabs**](https://github.com/ELGLabs) · Python 3.10+ · ONNX · [Giấy phép MIT](LICENSE) · [GitHub Releases](https://github.com/ELGLabs/yersin-ocr/releases)
 
-Bộ công cụ Python để kiểm tra cấu trúc tệp ONNX ngoại tuyến. Bạn có thể chạy ví dụ với ảnh giả lập hoặc kiểm tra một mô hình có sẵn trên máy.
+**Yersin OCR** là bộ công cụ Python để kiểm tra cấu trúc mô hình nhận dạng ký tự quang học (OCR) ở định dạng ONNX. Dự án xuất phát từ nghiên cứu độc lập về CAPTCHA trên cổng đăng nhập của Đại học Yersin Đà Lạt.
+
+Bạn có thể kiểm tra tệp ONNX ngay trên máy để xem phiên bản IR, số nút, số đầu vào và số đầu ra. Ví dụ đi kèm dùng ảnh giả lập và chạy ngoại tuyến.
 
 > [!NOTE]
-> **Hiện chưa có mô hình OCR để tải xuống.** [GitHub Releases](https://github.com/ELGLabs/yersin-university-login-captcha-ocr-lab/releases) đang trống. Thư mục `models/` trong bản clone chỉ có tệp giữ chỗ. Ví dụ bên dưới chạy độc lập, không cần tải trọng số.
+> **Hiện chưa có mô hình OCR để tải xuống.** Bản clone và [GitHub Releases](https://github.com/ELGLabs/yersin-ocr/releases) đều chưa có trọng số. Bạn vẫn có thể chạy ví dụ bên dưới.
 
 ## Chạy thử
 
@@ -65,4 +67,4 @@ python -m unittest discover -s tests -v
 
 [Giấy phép MIT](LICENSE) cho phép sử dụng, sửa đổi và phân phối phần mềm, kể cả trong sản phẩm thương mại. Khi sao chép toàn bộ hoặc một phần đáng kể của phần mềm, hãy giữ nguyên thông báo bản quyền và nội dung cấp phép trong tệp `LICENSE`.
 
-Dự án độc lập, không đại diện cho Đại học Yersin Đà Lạt. Giấy phép phần mềm không cấp quyền đối với dữ liệu, trọng số hay nhãn hiệu của bên thứ ba.
+Yersin OCR không đại diện cho Đại học Yersin Đà Lạt. Giấy phép phần mềm không cấp quyền đối với dữ liệu, trọng số hay nhãn hiệu của bên thứ ba.

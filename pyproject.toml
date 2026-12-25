@@ -3,14 +3,19 @@ requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "yersin-university-login-captcha-ocr-lab"
+name = "yersin-ocr"
 version = "0.1.0"
-description = "Offline ONNX model inspection for the Yersin University Login CAPTCHA OCR Lab"
+description = "Inspect and validate ONNX model graphs offline for optical character recognition (OCR) research."
+keywords = ["ocr", "optical-character-recognition", "onnx", "model-validation", "computer-vision"]
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.23", "onnx>=1.16,<2", "protobuf>=4.25"]
+
+[project.urls]
+Repository = "https://github.com/ELGLabs/yersin-ocr"
+Issues = "https://github.com/ELGLabs/yersin-ocr/issues"
 
 [tool.setuptools]
 packages = ["yersin_ocr_lab"]
