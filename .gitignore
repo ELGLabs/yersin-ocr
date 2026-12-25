@@ -2,14 +2,10 @@
 __pycache__/
 *.py[cod]
 *.egg-info/
-.pytest_cache/
-.ruff_cache/
 .coverage
 build/
 dist/
-.venv/
 .DS_Store
-.serena/
 
 # Local archives, datasets and model exports
 /legacy/
@@ -27,3 +23,7 @@ dist/
 *.pt
 *.pth
 *.ckpt
+
+# Ignore dot directories at any depth, including .venv and .serena.
+# Keep this after the model documentation exceptions.
+.*/
