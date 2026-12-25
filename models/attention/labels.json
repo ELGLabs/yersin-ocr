@@ -1,0 +1,6 @@
+{
+  "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "input": "image [N,1,70,200], grayscale float32 in [-1,1]",
+  "output": "logits [N,5,26]; argmax each position",
+  "test_count": 578
+}

@@ -1,0 +1,7 @@
+{
+  "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "input": "image [N,1,70,200], grayscale float32 in [-1,1]",
+  "output": "logits [N,50,27]; CTC, class 0 is blank, class k is ALPHABET[k-1]",
+  "decode": "argmax each timestep, drop blanks and repeats",
+  "test_count": 1769
+}
