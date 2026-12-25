@@ -1,0 +1,26 @@
+# Python and local tools
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+.venv/
+.DS_Store
+.serena/
+
+# Local archives, datasets and model exports
+/legacy/
+/data/raw/
+/data/processed/
+/models/*
+!/models/.gitkeep
+/runs/
+/outputs/
+*.onnx
+*.onnx.data
+*.pt
+*.pth
+*.ckpt

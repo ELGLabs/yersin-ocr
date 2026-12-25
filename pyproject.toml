@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yersin-university-login-captcha-ocr-lab"
+version = "0.1.0"
+description = "Offline ONNX model inspection for the Yersin University Login CAPTCHA OCR Lab"
+readme = "README.md"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "onnx>=1.16,<2", "protobuf>=4.25"]
+
+[tool.setuptools]
+packages = ["yersin_ocr_lab"]
