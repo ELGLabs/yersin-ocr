@@ -15,8 +15,11 @@ dist/
 /legacy/
 /data/raw/
 /data/processed/
-/models/*
-!/models/.gitkeep
+# Track model documentation only, including one README per variant.
+/models/**
+!/models/*/
+!/models/README.md
+!/models/*/README.md
 /runs/
 /outputs/
 *.onnx

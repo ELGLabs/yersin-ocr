@@ -7,7 +7,7 @@
 Bạn có thể kiểm tra tệp ONNX ngay trên máy để xem phiên bản IR, số nút, số đầu vào và số đầu ra. Ví dụ đi kèm dùng ảnh giả lập và chạy ngoại tuyến.
 
 > [!NOTE]
-> **Hiện chưa có mô hình OCR để tải xuống.** Bản clone và [GitHub Releases](https://github.com/ELGLabs/yersin-ocr/releases) đều chưa có trọng số. Bạn vẫn có thể chạy ví dụ bên dưới.
+> **[Danh mục 7 phiên bản](models/README.md)** ghi lại nguồn gốc, cấu trúc và mã SHA-256 của từng bản. Git và [GitHub Releases](https://github.com/ELGLabs/yersin-ocr/releases) chưa có tệp mô hình hoặc nhãn. Ví dụ bên dưới chạy độc lập.
 
 ## Chạy thử
 
